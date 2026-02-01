@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technologies - Jaytra.Ai</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-4" style="gap: 10px;">
+                <img src="./logo.jpeg" alt="Jaytra.Ai Logo" style="height: 40px; width: auto; object-fit: contain;">
+            </a>
+            <div class="hidden md:flex items-center" style="display: flex; align-items: center;">
+                <ul class="flex">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="our-work.html" class="nav-link">Our Work</a></li>
+                    <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                    <li><a href="technologies.html" class="nav-link">Technologies</a></li>
+                    <li><a href="careers.html" class="nav-link">Careers</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-sun" id="theme-icon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container animate-fade-in" style="padding: 4rem 20px;">
+            <h1 class="heading-xl text-center mb-4" style="margin-bottom: 3rem;">Technologies & <span
+                    class="text-gradient">Domains</span></h1>
+
+            <!-- Technologies Section -->
+            <section style="margin-bottom: 4rem;">
+                <h2 class="heading-lg mb-4" style="text-align: center; margin-bottom: 2rem;">Our Tech Stack</h2>
+                <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+
+                    <div class="card">
+                        <h3 class="heading-md flex items-center gap-4"
+                            style="gap: 0.5rem; margin-bottom: 1rem; color: var(--accent-primary); display: flex; align-items: center;">
+                            <i class="fas fa-code"></i> Languages
+                        </h3>
+                        <ul style="color: var(--text-secondary);">
+                            <li>Java</li>
+                            <li>Python</li>
+                            <li>JavaScript / TypeScript</li>
+                            <li>C#</li>
+                            <li>Dart</li>
+                        </ul>
+                    </div>
+
+                    <div class="card">
+                        <h3 class="heading-md flex items-center gap-4"
+                            style="gap: 0.5rem; margin-bottom: 1rem; color: var(--accent-primary); display: flex; align-items: center;">
+                            <i class="fas fa-globe"></i> Web
+                        </h3>
+                        <ul style="color: var(--text-secondary);">
+                            <li>React.js / Next.js</li>
+                            <li>Angular</li>
+                            <li>Node.js / Express</li>
+                            <li>Spring Boot</li>
+                            <li>ASP.NET Core</li>
+                        </ul>
+                    </div>
+
+                    <div class="card">
+                        <h3 class="heading-md flex items-center gap-4"
+                            style="gap: 0.5rem; margin-bottom: 1rem; color: var(--accent-primary); display: flex; align-items: center;">
+                            <i class="fas fa-robot"></i> AI & ML
+                        </h3>
+                        <ul style="color: var(--text-secondary);">
+                            <li>Computer Vision</li>
+                            <li>NLP</li>
+                            <li>Chatbots</li>
+                            <li>Agentic AI</li>
+                            <li>TensorFlow / PyTorch (Conceptual)</li>
+                        </ul>
+                    </div>
+
+                    <div class="card">
+                        <h3 class="heading-md flex items-center gap-4"
+                            style="gap: 0.5rem; margin-bottom: 1rem; color: var(--accent-primary); display: flex; align-items: center;">
+                            <i class="fas fa-mobile-alt"></i> Mobile & DB
+                        </h3>
+                        <ul style="color: var(--text-secondary);">
+                            <li>Flutter</li>
+                            <li>React Native</li>
+                            <li>MongoDB</li>
+                            <li>PostgreSQL / MySQL</li>
+                            <li>SQLite</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Domains Section -->
+            <section>
+                <h2 class="heading-lg mb-4" style="text-align: center; margin-bottom: 2rem;">Industry Domains</h2>
+                <div
+                    style="display: flex; flex-wrap: wrap; justifyContent: center; gap: 1rem; justify-content: center;">
+                    <span
+                        style="padding: 12px 24px; background: var(--bg-secondary); border-radius: var(--radius-lg); border: 1px solid var(--accent-primary); color: var(--text-primary); font-weight: 600;">FinTech</span>
+                    <span
+                        style="padding: 12px 24px; background: var(--bg-secondary); border-radius: var(--radius-lg); border: 1px solid var(--accent-primary); color: var(--text-primary); font-weight: 600;">HealthTech</span>
+                    <span
+                        style="padding: 12px 24px; background: var(--bg-secondary); border-radius: var(--radius-lg); border: 1px solid var(--accent-primary); color: var(--text-primary); font-weight: 600;">EdTech</span>
+                    <span
+                        style="padding: 12px 24px; background: var(--bg-secondary); border-radius: var(--radius-lg); border: 1px solid var(--accent-primary); color: var(--text-primary); font-weight: 600;">HRTech</span>
+                    <span
+                        style="padding: 12px 24px; background: var(--bg-secondary); border-radius: var(--radius-lg); border: 1px solid var(--accent-primary); color: var(--text-primary); font-weight: 600;">E-Commerce</span>
+                    <span
+                        style="padding: 12px 24px; background: var(--bg-secondary); border-radius: var(--radius-lg); border: 1px solid var(--accent-primary); color: var(--text-primary); font-weight: 600;">Travel
+                        & Tourism</span>
+                    <span
+                        style="padding: 12px 24px; background: var(--bg-secondary); border-radius: var(--radius-lg); border: 1px solid var(--accent-primary); color: var(--text-primary); font-weight: 600;">Enterprise
+                        Software</span>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer
+        style="padding: 2rem 0; text-align: center; background-color: var(--bg-secondary); margin-top: auto; border-top: 1px solid var(--border-color);">
+        <div class="container">
+            <p style="color: var(--text-secondary);">
+                &copy; <span id="year"></span> <span class="text-gradient font-bold"
+                    style="font-weight: bold;">Jaytra.Ai</span>. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+        const toggleBtn = document.getElementById('theme-toggle');
+        const icon = document.getElementById('theme-icon');
+        let theme = localStorage.getItem('theme') || 'dark';
+
+        document.documentElement.setAttribute('data-theme', theme);
+        icon.className = theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+
+        toggleBtn.addEventListener('click', () => {
+            theme = theme === 'dark' ? 'light' : 'dark';
+            localStorage.setItem('theme', theme);
+            document.documentElement.setAttribute('data-theme', theme);
+            icon.className = theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+        });
+    </script>
+</body>
+
+</html>

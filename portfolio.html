@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Jaytra.Ai</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-4" style="gap: 10px;">
+                <img src="./logo.jpeg" alt="Jaytra.Ai Logo" style="height: 40px; width: auto; object-fit: contain;">
+            </a>
+            <div class="hidden md:flex items-center" style="display: flex; align-items: center;">
+                <ul class="flex">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="our-work.html" class="nav-link">Our Work</a></li>
+                    <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                    <li><a href="technologies.html" class="nav-link">Technologies</a></li>
+                    <li><a href="careers.html" class="nav-link">Careers</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-sun" id="theme-icon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container animate-fade-in" style="padding: 4rem 20px;">
+            <h1 class="heading-xl text-center mb-4" style="margin-bottom: 3rem;">Our <span
+                    class="text-gradient">Portfolio</span></h1>
+
+            <div class="grid" style="grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 2rem;">
+                <!-- Project 1 -->
+                <div class="card flex flex-col justify-between"
+                    style="display: flex; flex-direction: column; justify-content: space-between;">
+                    <div>
+                        <h3 class="heading-md mb-4" style="margin-bottom: 1rem; color: var(--accent-primary);">ADAS –
+                            Advanced Driver Assistance System</h3>
+                        <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">Multi-modal AI system for
+                            autonomous driving using computer vision, YOLOv8, and SVM. Features object detection and
+                            real-time virtual performance.</p>
+                        <div class="flex" style="flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem;">
+                            <span
+                                style="font-size: 0.8rem; padding: 4px 8px; background: rgba(255,255,255,0.05); border-radius: 4px; border: 1px solid var(--border-color); white-space: nowrap;">Python</span>
+                            <span
+                                style="font-size: 0.8rem; padding: 4px 8px; background: rgba(255,255,255,0.05); border-radius: 4px; border: 1px solid var(--border-color); white-space: nowrap;">YOLOv8</span>
+                            <span
+                                style="font-size: 0.8rem; padding: 4px 8px; background: rgba(255,255,255,0.05); border-radius: 4px; border: 1px solid var(--border-color); white-space: nowrap;">OpenCV</span>
+                            <span
+                                style="font-size: 0.8rem; padding: 4px 8px; background: rgba(255,255,255,0.05); border-radius: 4px; border: 1px solid var(--border-color); white-space: nowrap;">SVM</span>
+                        </div>
+                    </div>
+                    <a href="https://github.com/kevalmadariya/ADAS" target="_blank" rel="noopener noreferrer"
+                        class="btn btn-secondary flex items-center justify-between"
+                        style="width: 100%; margin-top: auto; display: flex; justify-content: space-between; align-items: center;">
+                        View Source <i class="fab fa-github"></i>
+                    </a>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="card flex flex-col justify-between"
+                    style="display: flex; flex-direction: column; justify-content: space-between;">
+                    <div>
+                        <h3 class="heading-md mb-4" style="margin-bottom: 1rem; color: var(--accent-primary);">Plant
+                            Intelligence</h3>
+                        <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">AI-driven plant care platform
+                            with disease detection, chatbot support, and e-commerce marketplace.</p>
+                        <div class="flex" style="flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem;">
+                            <span
+                                style="font-size: 0.8rem; padding: 4px 8px; background: rgba(255,255,255,0.05); border-radius: 4px; border: 1px solid var(--border-color); white-space: nowrap;">Next.js</span>
+                            <span
+                                style="font-size: 0.8rem; padding: 4px 8px; background: rgba(255,255,255,0.05); border-radius: 4px; border: 1px solid var(--border-color); white-space: nowrap;">Node.js</span>
+                            <span
+                                style="font-size: 0.8rem; padding: 4px 8px; background: rgba(255,255,255,0.05); border-radius: 4px; border: 1px solid var(--border-color); white-space: nowrap;">Flask</span>
+                            <span
+                                style="font-size: 0.8rem; padding: 4px 8px; background: rgba(255,255,255,0.05); border-radius: 4px; border: 1px solid var(--border-color); white-space: nowrap;">MongoDB</span>
+                        </div>
+                    </div>
+                    <a href="https://github.com/jkchavda8/Plant_Intelligence" target="_blank" rel="noopener noreferrer"
+                        class="btn btn-secondary flex items-center justify-between"
+                        style="width: 100%; margin-top: auto; display: flex; justify-content: space-between; align-items: center;">
+                        View Source <i class="fab fa-github"></i>
+                    </a>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="card flex flex-col justify-between"
+                    style="display: flex; flex-direction: column; justify-content: space-between;">
+                    <div>
+                        <h3 class="heading-md mb-4" style="margin-bottom: 1rem; color: var(--accent-primary);">
+                            Restaurant Booking System</h3>
+                        <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">Full-featured restaurant booking
+                            platform with table management and user authentication.</p>
+                        <div class="flex" style="flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem;">
+                            <span
+                                style="font-size: 0.8rem; padding: 4px 8px; background: rgba(255,255,255,0.05); border-radius: 4px; border: 1px solid var(--border-color); white-space: nowrap;">.NET
+                                Core</span>
+                            <span
+                                style="font-size: 0.8rem; padding: 4px 8px; background: rgba(255,255,255,0.05); border-radius: 4px; border: 1px solid var(--border-color); white-space: nowrap;">SQL</span>
+                        </div>
+                    </div>
+                    <a href="https://github.com/Akshay3237/RestaurantBookingApp" target="_blank"
+                        rel="noopener noreferrer" class="btn btn-secondary flex items-center justify-between"
+                        style="width: 100%; margin-top: auto; display: flex; justify-content: space-between; align-items: center;">
+                        View Source <i class="fab fa-github"></i>
+                    </a>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="card flex flex-col justify-between"
+                    style="display: flex; flex-direction: column; justify-content: space-between;">
+                    <div>
+                        <h3 class="heading-md mb-4" style="margin-bottom: 1rem; color: var(--accent-primary);">Parking
+                            Management API</h3>
+                        <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">RESTful API for managing parking
+                            operations, space availability, and billing.</p>
+                        <div class="flex" style="flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem;">
+                            <span
+                                style="font-size: 0.8rem; padding: 4px 8px; background: rgba(255,255,255,0.05); border-radius: 4px; border: 1px solid var(--border-color); white-space: nowrap;">Spring
+                                Boot</span>
+                            <span
+                                style="font-size: 0.8rem; padding: 4px 8px; background: rgba(255,255,255,0.05); border-radius: 4px; border: 1px solid var(--border-color); white-space: nowrap;">SQL</span>
+                        </div>
+                    </div>
+                    <a href="https://github.com/Akshay3237/parking_management_api" target="_blank"
+                        rel="noopener noreferrer" class="btn btn-secondary flex items-center justify-between"
+                        style="width: 100%; margin-top: auto; display: flex; justify-content: space-between; align-items: center;">
+                        View Source <i class="fab fa-github"></i>
+                    </a>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="card flex flex-col justify-between"
+                    style="display: flex; flex-direction: column; justify-content: space-between;">
+                    <div>
+                        <h3 class="heading-md mb-4" style="margin-bottom: 1rem; color: var(--accent-primary);">Gmail
+                            Handler</h3>
+                        <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">Web app to manage Gmail with
+                            OAuth2 and AI-powered email summarization.</p>
+                        <div class="flex" style="flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem;">
+                            <span
+                                style="font-size: 0.8rem; padding: 4px 8px; background: rgba(255,255,255,0.05); border-radius: 4px; border: 1px solid var(--border-color); white-space: nowrap;">ASP.NET
+                                Core</span>
+                            <span
+                                style="font-size: 0.8rem; padding: 4px 8px; background: rgba(255,255,255,0.05); border-radius: 4px; border: 1px solid var(--border-color); white-space: nowrap;">Gemini
+                                API</span>
+                            <span
+                                style="font-size: 0.8rem; padding: 4px 8px; background: rgba(255,255,255,0.05); border-radius: 4px; border: 1px solid var(--border-color); white-space: nowrap;">Gmail
+                                API</span>
+                        </div>
+                    </div>
+                    <a href="https://github.com/Akshay3237/Gmail_management_web" target="_blank"
+                        rel="noopener noreferrer" class="btn btn-secondary flex items-center justify-between"
+                        style="width: 100%; margin-top: auto; display: flex; justify-content: space-between; align-items: center;">
+                        View Source <i class="fab fa-github"></i>
+                    </a>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="card flex flex-col justify-between"
+                    style="display: flex; flex-direction: column; justify-content: space-between;">
+                    <div>
+                        <h3 class="heading-md mb-4" style="margin-bottom: 1rem; color: var(--accent-primary);">Tourism &
+                            Facilities</h3>
+                        <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">Intelligent platform for
+                            discovering hotels and tourist places with ML-based review analysis.</p>
+                        <div class="flex" style="flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem;">
+                            <span
+                                style="font-size: 0.8rem; padding: 4px 8px; background: rgba(255,255,255,0.05); border-radius: 4px; border: 1px solid var(--border-color); white-space: nowrap;">Angular</span>
+                            <span
+                                style="font-size: 0.8rem; padding: 4px 8px; background: rgba(255,255,255,0.05); border-radius: 4px; border: 1px solid var(--border-color); white-space: nowrap;">Node.js</span>
+                            <span
+                                style="font-size: 0.8rem; padding: 4px 8px; background: rgba(255,255,255,0.05); border-radius: 4px; border: 1px solid var(--border-color); white-space: nowrap;">Python
+                                Flask</span>
+                            <span
+                                style="font-size: 0.8rem; padding: 4px 8px; background: rgba(255,255,255,0.05); border-radius: 4px; border: 1px solid var(--border-color); white-space: nowrap;">MongoDB</span>
+                        </div>
+                    </div>
+                    <a href="https://github.com/jkchavda8/Tourism_-_Facilities" target="_blank"
+                        rel="noopener noreferrer" class="btn btn-secondary flex items-center justify-between"
+                        style="width: 100%; margin-top: auto; display: flex; justify-content: space-between; align-items: center;">
+                        View Source <i class="fab fa-github"></i>
+                    </a>
+                </div>
+
+                <!-- Project 7 -->
+                <div class="card flex flex-col justify-between"
+                    style="display: flex; flex-direction: column; justify-content: space-between;">
+                    <div>
+                        <h3 class="heading-md mb-4" style="margin-bottom: 1rem; color: var(--accent-primary);">LendNova
+                        </h3>
+                        <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">AI-powered lending system where
+                            users borrow loans against investments with risk assessment.</p>
+                        <div class="flex" style="flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem;">
+                            <span
+                                style="font-size: 0.8rem; padding: 4px 8px; background: rgba(255,255,255,0.05); border-radius: 4px; border: 1px solid var(--border-color); white-space: nowrap;">ReactJS</span>
+                            <span
+                                style="font-size: 0.8rem; padding: 4px 8px; background: rgba(255,255,255,0.05); border-radius: 4px; border: 1px solid var(--border-color); white-space: nowrap;">Java</span>
+                            <span
+                                style="font-size: 0.8rem; padding: 4px 8px; background: rgba(255,255,255,0.05); border-radius: 4px; border: 1px solid var(--border-color); white-space: nowrap;">MongoDB</span>
+                            <span
+                                style="font-size: 0.8rem; padding: 4px 8px; background: rgba(255,255,255,0.05); border-radius: 4px; border: 1px solid var(--border-color); white-space: nowrap;">ML</span>
+                        </div>
+                    </div>
+                    <a href="https://github.com/kevalmadariya/Java-Microservices" target="_blank"
+                        rel="noopener noreferrer" class="btn btn-secondary flex items-center justify-between"
+                        style="width: 100%; margin-top: auto; display: flex; justify-content: space-between; align-items: center;">
+                        View Source <i class="fab fa-github"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer
+        style="padding: 2rem 0; text-align: center; background-color: var(--bg-secondary); margin-top: auto; border-top: 1px solid var(--border-color);">
+        <div class="container">
+            <p style="color: var(--text-secondary);">
+                &copy; <span id="year"></span> <span class="text-gradient font-bold"
+                    style="font-weight: bold;">Jaytra.Ai</span>. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+        const toggleBtn = document.getElementById('theme-toggle');
+        const icon = document.getElementById('theme-icon');
+        let theme = localStorage.getItem('theme') || 'dark';
+
+        document.documentElement.setAttribute('data-theme', theme);
+        icon.className = theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+
+        toggleBtn.addEventListener('click', () => {
+            theme = theme === 'dark' ? 'light' : 'dark';
+            localStorage.setItem('theme', theme);
+            document.documentElement.setAttribute('data-theme', theme);
+            icon.className = theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+        });
+    </script>
+</body>
+
+</html>

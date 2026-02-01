@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers - Jaytra.Ai</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-4" style="gap: 10px;">
+                <img src="./logo.jpeg" alt="Jaytra.Ai Logo" style="height: 40px; width: auto; object-fit: contain;">
+            </a>
+            <div class="hidden md:flex items-center" style="display: flex; align-items: center;">
+                <ul class="flex">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="our-work.html" class="nav-link">Our Work</a></li>
+                    <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                    <li><a href="technologies.html" class="nav-link">Technologies</a></li>
+                    <li><a href="careers.html" class="nav-link">Careers</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-sun" id="theme-icon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container animate-fade-in" style="padding: 4rem 20px; max-width: 900px;">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <h1 class="heading-xl mb-4">Join Our <span class="text-gradient">Team</span></h1>
+                <p style="font-size: 1.2rem; color: var(--text-secondary);">
+                    Join our growing team and build amazing digital products with us. We’re always looking for
+                    passionate learners and creators.
+                </p>
+            </div>
+
+            <div class="grid"
+                style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; margin-bottom: 4rem;">
+                <div class="card text-center" style="text-align: center;">
+                    <i class="fas fa-rocket fa-2x" style="color: var(--accent-primary); margin-bottom: 1rem;"></i>
+                    <h3 class="heading-md">Real Experience</h3>
+                    <p style="color: var(--text-secondary);">Work on live projects and solve real-world problems.</p>
+                </div>
+                <div class="card text-center" style="text-align: center;">
+                    <i class="fas fa-graduation-cap fa-2x"
+                        style="color: var(--accent-primary); margin-bottom: 1rem;"></i>
+                    <h3 class="heading-md">Mentorship</h3>
+                    <p style="color: var(--text-secondary);">Learn from experienced founders and developers.</p>
+                </div>
+                <div class="card text-center" style="text-align: center;">
+                    <i class="fas fa-hands-helping fa-2x"
+                        style="color: var(--accent-primary); margin-bottom: 1rem;"></i>
+                    <h3 class="heading-md">Flexible Culture</h3>
+                    <p style="color: var(--text-secondary);">Remote-friendly, learning-focused startup environment.</p>
+                </div>
+            </div>
+
+            <div class="card" style="border: 1px solid var(--accent-secondary);">
+                <div class="flex justify-between items-center" style="flex-wrap: wrap; gap: 1rem;">
+                    <div>
+                        <span
+                            style="background: var(--accent-secondary); color: #fff; padding: 4px 8px; border-radius: 4px; font-size: 0.8rem; font-weight: 700;">
+                            OPEN NOW
+                        </span>
+                        <h2 class="heading-lg" style="margin-top: 0.5rem;">Internship Opportunity</h2>
+                        <p style="color: var(--text-secondary); margin-bottom: 0.5rem;">
+                            <strong>Domains:</strong> AI/ML, Agentic AI, MERN Stack, .NET, Spring Boot
+                        </p>
+                        <p style="color: var(--text-secondary);">
+                            <strong>Type:</strong> Unpaid | <strong>Duration:</strong> 3 Months |
+                            <strong>Start:</strong> 14-03-2026
+                        </p>
+                    </div>
+
+                    <a href="https://forms.gle/LBjJDHF8Kjqvbe899" target="_blank" rel="noopener noreferrer"
+                        class="btn btn-primary">
+                        Apply Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer
+        style="padding: 2rem 0; text-align: center; background-color: var(--bg-secondary); margin-top: auto; border-top: 1px solid var(--border-color);">
+        <div class="container">
+            <p style="color: var(--text-secondary);">
+                &copy; <span id="year"></span> <span class="text-gradient font-bold"
+                    style="font-weight: bold;">Jaytra.Ai</span>. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+        const toggleBtn = document.getElementById('theme-toggle');
+        const icon = document.getElementById('theme-icon');
+        let theme = localStorage.getItem('theme') || 'dark';
+
+        document.documentElement.setAttribute('data-theme', theme);
+        icon.className = theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+
+        toggleBtn.addEventListener('click', () => {
+            theme = theme === 'dark' ? 'light' : 'dark';
+            localStorage.setItem('theme', theme);
+            document.documentElement.setAttribute('data-theme', theme);
+            icon.className = theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+        });
+    </script>
+</body>
+
+</html>

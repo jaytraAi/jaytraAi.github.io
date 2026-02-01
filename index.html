@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaytra.Ai</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container flex justify-between items-center">
+            <!-- Logo -->
+            <a href="index.html" class="flex items-center gap-4" style="gap: 10px;">
+                <img src="./logo.jpeg" alt="Jaytra.Ai Logo" style="height: 40px; width: auto; object-fit: contain;">
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center" style="display: flex; align-items: center;">
+                <ul class="flex">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="our-work.html" class="nav-link">Our Work</a></li>
+                    <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                    <li><a href="technologies.html" class="nav-link">Technologies</a></li>
+                    <li><a href="careers.html" class="nav-link">Careers</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-sun" id="theme-icon"></i>
+                </button>
+            </div>
+
+            <!-- Mobile Menu Toggle (Functionality pending in original, hidden here) -->
+            <div style="display: none;">
+                <button class="text-2xl"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <div class="home-page animate-fade-in">
+            <!-- Hero Section -->
+            <section
+                style="height: 80vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 0 20px; background: radial-gradient(circle at center, var(--bg-secondary) 0%, var(--bg-primary) 100%);">
+                <h1 class="heading-xl mb-4" style="margin-bottom: 1rem;">Jaytra.Ai</h1>
+                <h2 class="heading-lg" style="margin-bottom: 2rem; color: var(--text-secondary);">
+                    Building Intelligent Software & <span class="text-gradient">AI Solutions</span> for the Future.
+                </h2>
+                <p style="font-size: 1.2rem; max-width: 600px; margin: 0 auto 2rem; color: var(--text-secondary);">
+                    We deliver scalable, intelligent, and reliable digital solutions that solve real-world problems
+                    using modern software engineering and AI.
+                </p>
+                <div class="flex gap-4" style="gap: 1rem; display: flex;">
+                    <a href="contact.html" class="btn btn-primary">Get Started</a>
+                    <a href="our-work.html" class="btn btn-secondary">View Work</a>
+                </div>
+            </section>
+
+            <!-- About / Introduction -->
+            <section class="container" style="padding: 4rem 20px;">
+                <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem;">
+                    <div>
+                        <h2 class="heading-lg mb-4"
+                            style="margin-bottom: 1.5rem; border-left: 4px solid var(--accent-primary); padding-left: 1rem;">
+                            Who We Are
+                        </h2>
+                        <p class="mb-4" style="margin-bottom: 1rem;">
+                            Jaytra.Ai is a technology-driven startup founded by enthusiastic innovators <strong>Jay,
+                                Akshay, and Kevel</strong>.
+                        </p>
+                        <p>
+                            We specialize in crafting custom web, mobile, and enterprise software, bridging the gap
+                            between traditional development and cutting-edge Artificial Intelligence.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2 class="heading-lg mb-4"
+                            style="margin-bottom: 1.5rem; border-left: 4px solid var(--accent-secondary); padding-left: 1rem;">
+                            Our Mission
+                        </h2>
+                        <p
+                            style="font-size: 1.1rem; font-style: italic; border-left: 2px solid var(--border-color); padding-left: 1rem;">
+                            "To deliver scalable, intelligent, and reliable digital solutions that solve real-world
+                            problems using modern software engineering and AI."
+                        </p>
+                        <div style="margin-top: 2rem;">
+                            <h3 class="heading-md" style="margin-bottom: 1rem;">Core Expertise:</h3>
+                            <ul style="list-style: disc; padding-left: 1.5rem; color: var(--text-secondary);">
+                                <li>Java, Python, Flutter, MERN Stack</li>
+                                <li>.NET & Spring Boot Applications</li>
+                                <li>AI / ML, Computer Vision, Agentic AI</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer
+        style="padding: 2rem 0; text-align: center; background-color: var(--bg-secondary); margin-top: auto; border-top: 1px solid var(--border-color);">
+        <div class="container">
+            <p style="color: var(--text-secondary);">
+                &copy; <span id="year"></span> <span class="text-gradient font-bold"
+                    style="font-weight: bold;">Jaytra.Ai</span>. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+        const toggleBtn = document.getElementById('theme-toggle');
+        const icon = document.getElementById('theme-icon');
+        let theme = localStorage.getItem('theme') || 'dark';
+
+        document.documentElement.setAttribute('data-theme', theme);
+        icon.className = theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+
+        toggleBtn.addEventListener('click', () => {
+            theme = theme === 'dark' ? 'light' : 'dark';
+            localStorage.setItem('theme', theme);
+            document.documentElement.setAttribute('data-theme', theme);
+            icon.className = theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+        });
+    </script>
+</body>
+
+</html>

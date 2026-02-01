@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Work - Jaytra.Ai</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-4" style="gap: 10px;">
+                <img src="./logo.jpeg" alt="Jaytra.Ai Logo" style="height: 40px; width: auto; object-fit: contain;">
+            </a>
+            <div class="hidden md:flex items-center" style="display: flex; align-items: center;">
+                <ul class="flex">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="our-work.html" class="nav-link">Our Work</a></li>
+                    <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                    <li><a href="technologies.html" class="nav-link">Technologies</a></li>
+                    <li><a href="careers.html" class="nav-link">Careers</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-sun" id="theme-icon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container animate-fade-in" style="padding: 4rem 20px;">
+            <h1 class="heading-xl text-center mb-4" style="margin-bottom: 3rem;">Our <span
+                    class="text-gradient">Work</span></h1>
+            <p class="text-center"
+                style="color: var(--text-secondary); margin-bottom: 4rem; max-width: 700px; margin: 0 auto 4rem;">
+                We partner with visionary companies to build transformative digital products. Here are some of the
+                impactful solutions we've delivered for our clients.
+            </p>
+
+            <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem;">
+                <!-- Project 1 -->
+                <div class="card" style="display: flex; flex-direction: column; align-items: flex-start;">
+                    <div style="margin-bottom: 1.5rem;">
+                        <i class="fas fa-laptop-code fa-3x" style="color: var(--accent-primary);"></i>
+                    </div>
+                    <h3 class="heading-md mb-4" style="margin-bottom: 1rem;">AI Resume Screening System</h3>
+                    <p style="color: var(--text-secondary); margin-bottom: 1.5rem; flex: 1;">An NLP-based hiring tool
+                        that automates resume parsing and ranking, helping HR teams shortlist candidates 10x faster.</p>
+                    <div class="flex" style="flex-wrap: wrap; gap: 0.5rem;">
+                        <span
+                            style="font-size: 0.8rem; padding: 4px 8px; background: var(--bg-tertiary); border-radius: 4px; color: var(--text-primary); font-weight: 600;">Python</span>
+                        <span
+                            style="font-size: 0.8rem; padding: 4px 8px; background: var(--bg-tertiary); border-radius: 4px; color: var(--text-primary); font-weight: 600;">NLP</span>
+                        <span
+                            style="font-size: 0.8rem; padding: 4px 8px; background: var(--bg-tertiary); border-radius: 4px; color: var(--text-primary); font-weight: 600;">React</span>
+                        <span
+                            style="font-size: 0.8rem; padding: 4px 8px; background: var(--bg-tertiary); border-radius: 4px; color: var(--text-primary); font-weight: 600;">FastAPI</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="card" style="display: flex; flex-direction: column; align-items: flex-start;">
+                    <div style="margin-bottom: 1.5rem;">
+                        <i class="fas fa-heartbeat fa-3x" style="color: var(--accent-secondary);"></i>
+                    </div>
+                    <h3 class="heading-md mb-4" style="margin-bottom: 1rem;">Healthcare Appointment & Diagnosis</h3>
+                    <p style="color: var(--text-secondary); margin-bottom: 1.5rem; flex: 1;">AI-powered diagnostic
+                        assistant and appointment booking system for clinics, improving patient triage efficiency.</p>
+                    <div class="flex" style="flex-wrap: wrap; gap: 0.5rem;">
+                        <span
+                            style="font-size: 0.8rem; padding: 4px 8px; background: var(--bg-tertiary); border-radius: 4px; color: var(--text-primary); font-weight: 600;">Flutter</span>
+                        <span
+                            style="font-size: 0.8rem; padding: 4px 8px; background: var(--bg-tertiary); border-radius: 4px; color: var(--text-primary); font-weight: 600;">TensorFlow
+                            Lite</span>
+                        <span
+                            style="font-size: 0.8rem; padding: 4px 8px; background: var(--bg-tertiary); border-radius: 4px; color: var(--text-primary); font-weight: 600;">Node.js</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="card" style="display: flex; flex-direction: column; align-items: flex-start;">
+                    <div style="margin-bottom: 1.5rem;">
+                        <i class="fas fa-user-graduate fa-3x" style="color: var(--accent-primary);"></i>
+                    </div>
+                    <h3 class="heading-md mb-4" style="margin-bottom: 1rem;">EdTech Smart Learning Platform</h3>
+                    <p style="color: var(--text-secondary); margin-bottom: 1.5rem; flex: 1;">Personalized learning
+                        experience with an AI Tutor that adapts to student progress and learning style.</p>
+                    <div class="flex" style="flex-wrap: wrap; gap: 0.5rem;">
+                        <span
+                            style="font-size: 0.8rem; padding: 4px 8px; background: var(--bg-tertiary); border-radius: 4px; color: var(--text-primary); font-weight: 600;">Next.js</span>
+                        <span
+                            style="font-size: 0.8rem; padding: 4px 8px; background: var(--bg-tertiary); border-radius: 4px; color: var(--text-primary); font-weight: 600;">OpenAI
+                            API</span>
+                        <span
+                            style="font-size: 0.8rem; padding: 4px 8px; background: var(--bg-tertiary); border-radius: 4px; color: var(--text-primary); font-weight: 600;">PostgreSQL</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer
+        style="padding: 2rem 0; text-align: center; background-color: var(--bg-secondary); margin-top: auto; border-top: 1px solid var(--border-color);">
+        <div class="container">
+            <p style="color: var(--text-secondary);">
+                &copy; <span id="year"></span> <span class="text-gradient font-bold"
+                    style="font-weight: bold;">Jaytra.Ai</span>. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+        const toggleBtn = document.getElementById('theme-toggle');
+        const icon = document.getElementById('theme-icon');
+        let theme = localStorage.getItem('theme') || 'dark';
+
+        document.documentElement.setAttribute('data-theme', theme);
+        icon.className = theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+
+        toggleBtn.addEventListener('click', () => {
+            theme = theme === 'dark' ? 'light' : 'dark';
+            localStorage.setItem('theme', theme);
+            document.documentElement.setAttribute('data-theme', theme);
+            icon.className = theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+        });
+    </script>
+</body>
+
+</html>

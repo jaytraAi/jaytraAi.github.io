@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Jaytra.Ai</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-4" style="gap: 10px;">
+                <img src="./logo.jpeg" alt="Jaytra.Ai Logo" style="height: 40px; width: auto; object-fit: contain;">
+            </a>
+            <div class="hidden md:flex items-center" style="display: flex; align-items: center;">
+                <ul class="flex">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="our-work.html" class="nav-link">Our Work</a></li>
+                    <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                    <li><a href="technologies.html" class="nav-link">Technologies</a></li>
+                    <li><a href="careers.html" class="nav-link">Careers</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-sun" id="theme-icon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container animate-fade-in" style="padding: 4rem 20px; max-width: 800px;">
+            <h1 class="heading-xl text-center" style="margin-bottom: 3rem;">Contact <span
+                    class="text-gradient">Us</span></h1>
+
+            <div class="card" style="padding: 3rem;">
+                <div class="flex flex-col gap-8" style="gap: 2rem;">
+
+                    <!-- Email -->
+                    <div class="flex items-center gap-4" style="gap: 1.5rem;">
+                        <i class="fas fa-envelope fa-2x"
+                            style="color: var(--accent-primary); width: 40px; text-align: center;"></i>
+                        <div>
+                            <h3 class="heading-md" style="margin-bottom: 0.25rem;">Email</h3>
+                            <a href="mailto:jaytra.ai@gmail.com"
+                                style="color: var(--text-secondary); font-size: 1.1rem;">jaytra.ai@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <!-- Phone -->
+                    <div class="flex items-center gap-4" style="gap: 1.5rem;">
+                        <i class="fas fa-phone-alt fa-2x"
+                            style="color: var(--accent-primary); width: 40px; text-align: center;"></i>
+                        <div>
+                            <h3 class="heading-md" style="margin-bottom: 0.25rem;">Phone</h3>
+                            <div
+                                style="color: var(--text-secondary); font-size: 1.1rem; display: flex; flex-direction: column; gap: 0.5rem;">
+                                <a href="tel:9687527623">+91 9687527623</a>
+                                <a href="tel:6352523855">+91 6352523855</a>
+                                <a href="tel:7984431312">+91 7984431312</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- WhatsApp (Optional based on prompt example "Chat Now") -->
+                    <div class="flex items-center gap-4" style="gap: 1.5rem;">
+                        <i class="fab fa-whatsapp fa-2x"
+                            style="color: var(--accent-primary); width: 40px; text-align: center;"></i>
+                        <div>
+                            <h3 class="heading-md" style="margin-bottom: 0.25rem;">WhatsApp</h3>
+                            <a href="https://wa.me/919687527623" target="_blank"
+                                style="color: var(--text-secondary); font-size: 1.1rem;">Chat Now</a>
+                        </div>
+                    </div>
+
+                    <!-- Location -->
+                    <div class="flex items-center gap-4" style="gap: 1.5rem;">
+                        <i class="fas fa-map-marker-alt fa-2x"
+                            style="color: var(--accent-primary); width: 40px; text-align: center;"></i>
+                        <div>
+                            <h3 class="heading-md" style="margin-bottom: 0.25rem;">Location</h3>
+                            <p style="color: var(--text-secondary); font-size: 1.1rem;">Gujarat, India</p>
+                        </div>
+                    </div>
+
+                    <!-- Hours -->
+                    <div class="flex items-center gap-4" style="gap: 1.5rem;">
+                        <i class="fas fa-clock fa-2x"
+                            style="color: var(--accent-primary); width: 40px; text-align: center;"></i>
+                        <div>
+                            <h3 class="heading-md" style="margin-bottom: 0.25rem;">Hours</h3>
+                            <p style="color: var(--text-secondary); font-size: 1.1rem;">Mon–Sat, 10AM–7PM</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer
+        style="padding: 2rem 0; text-align: center; background-color: var(--bg-secondary); margin-top: auto; border-top: 1px solid var(--border-color);">
+        <div class="container">
+            <p style="color: var(--text-secondary);">
+                &copy; <span id="year"></span> <span class="text-gradient font-bold"
+                    style="font-weight: bold;">Jaytra.Ai</span>. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+        const toggleBtn = document.getElementById('theme-toggle');
+        const icon = document.getElementById('theme-icon');
+        let theme = localStorage.getItem('theme') || 'dark';
+
+        document.documentElement.setAttribute('data-theme', theme);
+        icon.className = theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+
+        toggleBtn.addEventListener('click', () => {
+            theme = theme === 'dark' ? 'light' : 'dark';
+            localStorage.setItem('theme', theme);
+            document.documentElement.setAttribute('data-theme', theme);
+            icon.className = theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+        });
+    </script>
+</body>
+
+</html>
